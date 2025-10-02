@@ -1,5 +1,5 @@
 .footer {
-  background: #111;
+  background: #32345b;
   padding-top: 60px;
   padding-bottom: 60px;
 
@@ -9,7 +9,7 @@
 
 .footer-container {
   @include media(desktop) {
-    padding: 0 108px;
+    padding: 0 96px;
   }
 }
 
@@ -30,7 +30,7 @@
   font-size: 16px;
   line-height: 1.5;
   text-align: center;
-  color: #fff;
+  color: #f56a1e;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -82,7 +82,7 @@
   font-size: 16px;
   line-height: 1.5;
   text-align: center;
-  color: #fff;
+  color: #d6d6d6;
 
   @include media(desktop) {
   }

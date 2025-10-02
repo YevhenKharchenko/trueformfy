@@ -1,5 +1,5 @@
 .policy-section {
-  background: #f4f7ff;
+  background: #f5e1c7;
   padding-top: 112px;
   padding-bottom: 32px;
 
@@ -10,25 +10,25 @@
 }
 
 .policy-main-title {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 32px;
-  line-height: 1.5;
-  text-transform: uppercase;
-  color: #111;
+  line-height: 1.4375;
+  color: #32345b;
   margin-bottom: 40px;
 
   @include media(desktop) {
+    font-size: 42px;
+    line-height: 1.33333;
   }
 }
 
 .policy-title {
   font-family: 'Inter', sans-serif;
-  font-weight: 700;
-  font-size: 18px;
-  line-height: 1.33333;
-  text-transform: uppercase;
-  color: #111;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.4;
+  color: #32345b;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -36,11 +36,11 @@
 }
 
 .policy-subtitle {
-  font-family: 'Manrope', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 600;
   font-size: 16px;
   line-height: 1.5;
-  color: #111;
+  color: #32345b;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -48,11 +48,11 @@
 }
 
 .policy-text {
-  font-family: 'Manrope', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #565656;
+  color: #6b6b6b;
 
   &:not(:last-child) {
     margin-bottom: 32px;
@@ -68,11 +68,11 @@
 }
 
 .policy-item {
-  font-family: 'Manrope', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #565656;
+  color: #6b6b6b;
   margin-bottom: 8px;
 
   &:last-child {
