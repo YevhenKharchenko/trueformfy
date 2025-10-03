@@ -1,0 +1,143 @@
+.tracks-section {
+  background: #f5e1c7;
+  border-radius: 50px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+
+  @include media(desktop) {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+}
+
+.tracks-container {
+  @include media(desktop) {
+  }
+}
+
+.tracks-content-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.tracks-text-wrapper {
+  margin-bottom: 60px;
+
+  @include media(desktop) {
+    display: flex;
+    align-items: end;
+    gap: 60px;
+  }
+}
+
+.tracks-title-wrapper {
+  margin-bottom: 24px;
+
+  @include media(desktop) {
+    width: 100%;
+    max-width: 624px;
+    margin-bottom: 0;
+  }
+}
+
+.tracks-title {
+  text-align: left;
+
+  @include media(desktop) {
+  }
+}
+
+.tracks-subtitle {
+  @include media(desktop) {
+  }
+}
+
+.tracks-text {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #6b6b6b;
+
+  @include media(desktop) {
+    max-width: 564px;
+  }
+}
+
+.tracks-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    align-items: start;
+    justify-content: center;
+  }
+}
+
+.tracks-list-item {
+  border-radius: 16px;
+  padding: 12px;
+  width: 100%;
+  max-width: 288px;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  &:nth-child(even) {
+    .tracks-icon-wrapper {
+      border: 1px dashed #f56a1e;
+    }
+  }
+
+  @include media(desktop) {
+  }
+}
+
+.tracks-icon-wrapper {
+  border: 1px dashed #32345b;
+  border-radius: 40px;
+  min-width: 140px;
+  max-width: 140px;
+  height: 140px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 32px;
+
+  @include media(desktop) {
+  }
+}
+
+.tracks-icon {
+  @include media(desktop) {
+  }
+}
+
+.tracks-list-item-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.4;
+  text-align: center;
+  color: #32345b;
+  margin-bottom: 8px;
+
+  @include media(desktop) {
+  }
+}
+
+.tracks-list-item-text {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: center;
+  color: #6b6b6b;
+
+  @include media(desktop) {
+  }
+}

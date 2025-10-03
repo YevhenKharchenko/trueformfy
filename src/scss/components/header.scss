@@ -17,6 +17,12 @@
   }
 }
 
+.privacy-body {
+  .header {
+    background: #f5e1c7;
+  }
+}
+
 .header-container {
   @include media(desktop) {
   }
